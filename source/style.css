@@ -1,23 +1,95 @@
+:root {
+	--primary-color: #272142;
+	--secondary-color: #52a39b;
+}
+
 body {
-	background-color: #bfd3bf;
-	color: #050505;
+	color: var(--primary-color);
 	font-family: "Nunito", sans-serif;
+}
+
+nav {
+	padding: 1.5em 4em;
 }
 h1 {
 	font-size: 4.5rem;
+	font-weight: 600;
 }
-/* h1 .overline {
+h2 {
+	font-size: 3rem;
+	font-weight: 600;
+}
+
+h3 {
+	font-size: 2.25rem;
+	font-weight: 600;
+}
+a.nav-link {
 	font-size: 1.5rem;
+	font-weight: 600;
+	text-decoration: underline solid 1px;
 }
+
+a.nav-link.active {
+	color: var(--secondary-color);
+	text-decoration: none;
+}
+
+p.intro {
+	font-size: 1.5rem;
+	font-weight: 500;
+}
+
 div.hero-panel {
-	background-image: url("/images/hero-background.png");
+	background:
+		linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.4) 100%),
+		url("/images/hero-background-image.png");
 	background-position-x: 50%;
 	background-position-y: 50%;
 	background-size: cover;
-	padding-top: 20%;
-	padding-bottom: 20%;
+	color: #ffffff;
+	padding: 2em 1em;
 	text-align: center;
 }
-/* div.hero-text {
+
+div.hero-text {
 	max-width: 595px;
-} */
+}
+
+div.recipe-gallery {
+	max-width: 1160px;
+	padding: 2em;
+}
+
+div.recipe-card {
+	margin: 2em auto;
+}
+
+div.recipe-card img {
+	border-radius: 12px;
+}
+div.recipe-card p.card-title {
+	font-size: 1.25rem;
+	font-weight: 600;
+	padding-top: 10px;
+}
+footer {
+	background-color: #f9f7fe;
+	padding: 2em;
+}
+div.profile-panel {
+	margin: 2em auto;
+	max-width: 85%;
+	padding: 1em 10em;
+}
+p.social-links {
+	font-weight: 700;
+}
+
+div.favourite-recipes {
+	margin: 2em auto;
+}
+
+div.favourite-recipes h3 {
+	text-align: center;
+}

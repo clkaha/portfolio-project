@@ -1,3 +1,23 @@
 body {
-	font-family: "Poppins", sans-serif;
+	background-color: #bfd3bf;
+	color: #050505;
+	font-family: "Nunito", sans-serif;
 }
+h1 {
+	font-size: 4.5rem;
+}
+/* h1 .overline {
+	font-size: 1.5rem;
+}
+div.hero-panel {
+	background-image: url("/images/hero-background.png");
+	background-position-x: 50%;
+	background-position-y: 50%;
+	background-size: cover;
+	padding-top: 20%;
+	padding-bottom: 20%;
+	text-align: center;
+}
+/* div.hero-text {
+	max-width: 595px;
+} */

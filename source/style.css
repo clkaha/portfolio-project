@@ -1,6 +1,7 @@
 :root {
 	--primary-color: #272142;
-	--secondary-color: #52a39b;
+	--secondary-color: #41817a;
+	--tertiary-color: #e90c4d;
 }
 
 body {
@@ -23,6 +24,10 @@ h2 {
 h3 {
 	font-size: 2.25rem;
 	font-weight: 600;
+}
+
+img {
+	border-radius: 12px;
 }
 a.nav-link {
 	font-size: 1.5rem;
@@ -65,19 +70,20 @@ div.recipe-card {
 	margin: 2em auto;
 }
 
-div.recipe-card img {
-	border-radius: 12px;
-}
-div.recipe-card p.card-title {
+div.recipe-card h3.card-title a {
+	color: var(--primary-color);
 	font-size: 1.25rem;
 	font-weight: 600;
 	padding-top: 10px;
+	text-decoration: none;
 }
 footer {
 	background-color: #f9f7fe;
 	padding: 2em;
 }
-div.profile-panel {
+div.profile-panel,
+div.full-recipe,
+div.contact-panel {
 	margin: 2em auto;
 	max-width: 85%;
 	padding: 1em 10em;
@@ -90,6 +96,59 @@ div.favourite-recipes {
 	margin: 2em auto;
 }
 
-div.favourite-recipes h3 {
+div.favourite-recipes h2 {
 	text-align: center;
+}
+div.square-card-image {
+	aspect-ratio: 1/1;
+}
+div.landscape-card-image {
+	aspect-ratio: 3/2;
+}
+div.square-card-image img,
+div.landscape-card-image img {
+	height: 100%;
+	width: auto;
+	object-position: center;
+	object-fit: cover;
+}
+div.full-recipe h2 {
+	font-size: 2.25rem;
+	margin-top: 30px;
+}
+
+div.full-recipe h3 {
+	border-bottom: 1px dashed var(--secondary-color);
+	font-size: 1.5rem;
+	margin-bottom: 30px;
+	margin-top: 30px;
+	padding-bottom: 25px;
+}
+div.full-recipe h4 {
+	color: var(--tertiary-color);
+	font-size: 1.125rem;
+}
+div.ingredients li {
+	border-bottom: 1px dashed var(--secondary-color);
+	padding-bottom: 10px;
+	padding-top: 10px;
+}
+
+div.ingredients ul {
+	list-style-type: none;
+	padding-inline-start: 0px;
+}
+div.recipe-details {
+	padding-left: 0px;
+	padding-right: 0px;
+}
+div.contact-panel h2 {
+	color: var(--tertiary-color);
+	font-size: 1.5rem;
+}
+div.contact-details svg {
+	margin-right: 15px;
+}
+div.contact-details p {
+	font-size: 1.125rem;
 }

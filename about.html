@@ -3,6 +3,10 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="A collection of easy, delicious, and healthy recipes."
+		/>
 		<title>About us - Recipe collection</title>
 		<link
 			href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
@@ -66,10 +70,14 @@
 			</div>
 			<div class="profile-panel container-fluid">
 				<div class="row">
-					<div class="profile-picture md:col-6">
-						<img src="/images/profile-picture.jpg" alt="" class="img-fluid" />
+					<div class="profile-picture col-3 md:col-6">
+						<img
+							src="/images/profile-picture.jpg"
+							alt=""
+							class="img-fluid rounded-7"
+						/>
 					</div>
-					<div class="profile-text md:col-6">
+					<div class="profile-text col-9 md:col-6">
 						<h2>Carrot Cake Productions</h2>
 						<p>
 							Nisl faucibus quis urna nibh ut amet diam suscipit pretium massa
@@ -89,12 +97,12 @@
 				<div class="recipe-gallery container-fluid">
 					<h2>Favourite recipes</h2>
 					<div class="row">
-						<div class="recipe-card sm:col-4">
+						<div class="recipe-card sm:col-6 md:col-4">
 							<div class="square-card-image">
 								<img
 									src="/images/curry-soup-and-toast.jpg"
 									alt=""
-									class="img-fluid"
+									class="img-fluid rounded-7"
 								/>
 							</div>
 							<h3 class="card-title"><a href="">Curried pumpkin soup</a></h3>
@@ -103,9 +111,13 @@
 								lobortis consectetur volutpat commodo mi suspendisse odio.
 							</p>
 						</div>
-						<div class="recipe-card sm:col-4">
+						<div class="recipe-card sm:col-6 md:col-4">
 							<div class="square-card-image">
-								<img src="/images/pancakes.jpg" alt="" class="img-fluid" />
+								<img
+									src="/images/pancakes.jpg"
+									alt=""
+									class="img-fluid rounded-7"
+								/>
 							</div>
 							<h3 class="card-title">
 								<a href="">Pancakes and fresh berries</a>
@@ -115,12 +127,12 @@
 								lobortis consectetur volutpat commodo mi suspendisse odio.
 							</p>
 						</div>
-						<div class="recipe-card sm:col-4">
+						<div class="recipe-card sm:col-6 md:col-4">
 							<div class="square-card-image">
 								<img
 									src="/images/salad-and-bread.jpg"
 									alt=""
-									class="img-fluid"
+									class="img-fluid rounded-7"
 								/>
 							</div>
 							<h3 class="card-title">
@@ -136,12 +148,14 @@
 			</div>
 		</main>
 		<footer>
-			<div class="d-flex justify-content-evenly">
+			<div class="d-flex justify-content-between">
 				<div id="footer-logo"><i class="fa-solid fa-carrot fa-2xl"></i></div>
 				<div id="footer-social-links">
-					<i class="fa-brands fa-facebook fa-xl"></i
-					><i class="fa-brands fa-instagram fa-xl"></i
-					><i class="fa-brands fa-square-linkedin fa-xl"></i>
+					<div class="social-links">
+						<a href="#"> <i class="fa-brands fa-facebook fa-xl"></i></a
+						><a href="#"><i class="fa-brands fa-instagram fa-xl"></i></a
+						><a href="#"><i class="fa-brands fa-square-linkedin fa-xl"></i></a>
+					</div>
 				</div>
 				<div id="footer-copyright">© Carrot Cake Productions 2026</div>
 			</div>

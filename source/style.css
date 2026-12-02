@@ -8,20 +8,43 @@ body {
 	color: var(--primary-color);
 	font-family: "Nunito", sans-serif;
 }
-
+div.nav-container {
+	border-bottom: 2px solid #e5e5e5;
+}
 nav {
-	padding: 1.5em 4em;
+	padding: 1em;
+}
+
+nav img.site-logo {
+	height: 100%;
+	width: auto;
+}
+
+nav ul {
+	margin: auto 0;
+	padding: 0;
+}
+
+nav li {
+	display: inline;
+	margin-left: 1em;
+}
+nav li a {
+	color: var(--primary-color);
+	font-size: 1.5rem;
+	font-weight: 600;
+	text-decoration: underline solid 1px;
+}
+
+nav li a.active,
+nav a:hover {
+	color: var(--secondary-color);
+	text-decoration: none;
 }
 
 h1 {
 	font-size: 4.5rem;
 	font-weight: 600;
-}
-
-@media (max-width: 576px) {
-	h1 {
-		font-size: 4rem;
-	}
 }
 
 h2 {
@@ -38,22 +61,14 @@ img {
 	border-radius: 12px;
 }
 
-a.nav-link {
-	font-size: 1.5rem;
-	font-weight: 600;
-	text-decoration: underline solid 1px;
-}
-
-a.nav-link.active {
-	color: var(--secondary-color);
-	text-decoration: none;
-}
-
 p.intro {
 	font-size: 1.5rem;
 	font-weight: 500;
 }
 
+div.page-heading {
+	padding-top: 2em;
+}
 div.hero-panel {
 	background:
 		linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.4) 100%),
@@ -100,20 +115,6 @@ div.contact-panel {
 	padding: 1em 10em;
 }
 
-@media (max-width: 768px) {
-	div.profile-panel,
-	div.full-recipe,
-	div.contact-panel {
-		max-width: 100%;
-		padding: 1em 2em;
-	}
-
-	div.profile-panel h2,
-	div.contact-panel h2 {
-		margin-top: 30px;
-	}
-}
-
 p.social-links {
 	font-weight: 700;
 }
@@ -142,7 +143,7 @@ div.landscape-card-image img {
 }
 
 div.full-recipe h2 {
-	font-size: 2.25rem;
+	/* font-size: 3rem; */
 	margin-top: 30px;
 }
 
@@ -186,4 +187,24 @@ div.contact-details svg {
 
 div.contact-details p {
 	font-size: 1.125rem;
+}
+
+@media (max-width: 768px) {
+	div.profile-panel,
+	div.full-recipe,
+	div.contact-panel {
+		max-width: 100%;
+		padding: 1em 2em;
+	}
+
+	div.profile-panel h2,
+	div.contact-panel h2 {
+		margin-top: 30px;
+	}
+	h1 {
+		font-size: 4rem;
+	}
+	nav li a {
+		font-size: 1rem;
+	}
 }
